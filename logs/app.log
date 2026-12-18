@@ -130,3 +130,7 @@ Traceback (most recent call last):
   File "C:\Users\UAM GoldState\Documents\kittys_house\.venv\Lib\site-packages\django\utils\module_loading.py", line 27, in import_string
     raise ImportError("%s doesn't look like a module path" % dotted_path) from err
 ImportError:  doesn't look like a module path
+2026-12-18 14:33:54,804 INFO django.utils.autoreload C:\Users\UAM GoldState\Documents\kittys_house\config\wsgi.py changed, reloading.
+2026-12-18 14:33:59,089 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-12-18 14:42:55,352 INFO django.utils.autoreload C:\Users\UAM GoldState\Documents\kittys_house\config\wsgi.py changed, reloading.
+2026-12-18 14:42:56,745 INFO django.utils.autoreload Watching for file changes with StatReloader
